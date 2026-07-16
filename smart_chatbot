@@ -1,0 +1,31 @@
+print("🤖 Welcome to Smart Chatbot")
+print("---------------------------")
+
+name = input("Enter your name: ")
+
+print("Hello", name)
+
+while True:
+    print("\n1. About")
+    print("2. Help")
+    print("3. Time")
+    print("4. Exit")
+
+    choice = input("Enter your choice: ")
+
+    if choice == "1":
+        print("I am a simple chatbot created using Python.")
+
+    elif choice == "2":
+        print("I can answer basic options and interact with users.")
+
+    elif choice == "3":
+        print("Sorry, I cannot show the current time yet.")
+
+    elif choice == "4":
+        print("Thank you", name)
+        print("Goodbye!")
+        break
+
+    else:
+        print("Invalid choice. Please try again.")
